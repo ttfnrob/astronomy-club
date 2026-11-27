@@ -4,6 +4,10 @@ A collection of browser-based astronomy tools for the Friday astronomy club at W
 
 **Live hub:** https://club.orbitingfrog.com/ (GitHub Pages origin: https://ttfnrob.github.io/astronomy-club/).
 
+## Club links and books
+
+The page at `links/` collects astronomy websites shared by club members and books brought in to share. It is a static, manually curated list: it does not collect submissions or visitor data. External links go directly to NASA, Neal.fun, and the book publisher.
+
 ## Projects
 
 ### Earth, Moon and Sun
@@ -36,7 +40,7 @@ This is a static site with no build step or server-side code. Open `index.html` 
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/astronomy-club/` if serving the parent directory, or `http://localhost:8000/` if serving this repository itself. The standalone tools are under `tools/earth-moon-sun/`, `tools/exoplanet-drawing-board/`, `tools/iss-passes/`, `tools/mission-explorer/`, and `tools/scale-of-the-universe/`.
+Then visit `http://localhost:8000/astronomy-club/` if serving the parent directory, or `http://localhost:8000/` if serving this repository itself. The standalone tools are under `tools/earth-moon-sun/`, `tools/exoplanet-drawing-board/`, `tools/iss-passes/`, `tools/mission-explorer/`, and `tools/scale-of-the-universe/`. The club links page is at `links/`.
 
 The homepage is static HTML and CSS. The Earth, Moon and Sun model is a standalone page with vanilla WebGL and no JavaScript libraries; its NASA textures and tool-card screenshots are bundled locally. There are no analytics, accounts, or server-side data collection. The ISS tool bundles satellite.js, three.js, and Leaflet locally; it contacts CelesTrak for orbit data and OpenStreetMap for optional map tiles and place search. The Mission Explorer embeds its trajectory data and photographs and makes no live astronomy data/API requests or user-data collection; it loads Three.js from cdnjs for WebGL and optional fonts from Google Fonts. The Scale of the Universe page bundles its images locally, uses system fonts, and makes no network requests.
 
