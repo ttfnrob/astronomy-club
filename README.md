@@ -6,7 +6,7 @@ A collection of browser-based astronomy tools for the Friday astronomy club at W
 
 ## Club links and books
 
-The page at `links/` collects astronomy websites shared by club members and books brought in to share. It is a static, manually curated list: it does not collect submissions or visitor data. Its preview artwork is original, locally bundled SVG, so the page does not depend on third-party screenshot servers or remote image requests. External links go directly to NASA, Neal.fun, and the book publisher.
+The page at `links/` collects astronomy websites shared by club members and books brought in to share. It is a static, manually curated list: it does not collect submissions or visitor data. Its preview artwork is original, locally bundled SVG, so the page does not depend on third-party screenshot servers or remote image requests. External links go directly to NASA, Neal.fun, Scale of the Universe, and the book publisher.
 
 ## Projects
 
