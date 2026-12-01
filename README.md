@@ -4,6 +4,10 @@ A collection of browser-based astronomy tools for the Friday astronomy club at W
 
 **Live hub:** https://club.orbitingfrog.com/ (GitHub Pages origin: https://ttfnrob.github.io/astronomy-club/).
 
+## Infrared photo gallery
+
+The homepage gallery shows thermal-camera snapshots from the club session on 27 November 2026. Optimized WebP images live in `assets/infrared/`; clicking a thumbnail opens it in an accessible dialog. To add later photos, place optimized WebP files in that folder and add a matching `<figure class="infrared-photo">` entry to the `.infrared-grid` in `index.html`. Give each image useful alt text and its button a caption and distinct `aria-label`. Re-encode originals without camera metadata before adding them.
+
 ## Club links and books
 
 The page at `links/` collects astronomy websites shared by club members and books brought in to share. It is a static, manually curated list: it does not collect submissions or visitor data. Its preview artwork is original, locally bundled SVG, so the page does not depend on third-party screenshot servers or remote image requests. External links go directly to NASA, Neal.fun, Scale of the Universe, and the book publisher.
